@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#061115">
+ <meta name="description" content="GRID is a passive information dashboard for Windows. See weather, air traffic, world events and PC performance on one screen.">
+ <title>GRID — Desktop observatory for Windows</title>
+ <link rel="icon" href="mark.svg">
+ <link rel="stylesheet" href="grid.css">
+ <script defer src="grid.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+ <a class="brand" href="index.html" aria-label="GRID home"><img src="mark.svg" alt="" width="47" height="27">GRID</a>
+ <nav aria-label="Main"><a href="#preview">Preview</a><a href="#setup">Setup</a><a href="#help">Help</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main id="main">
+ <section class="hero wrap" aria-labelledby="intro">
+  <div class="copy">
+   <div class="eyebrow"><span class="windows" aria-hidden="true"></span>Windows desktop preview</div>
+   <h1 id="intro">Your desktop<br><em>observatory.</em></h1>
+   <p>Turn a second screen into a quiet, always-updating view of local weather, nearby flights, world events and your PC’s performance.</p>
+   <div class="actions"><a class="primary" href="#preview">Explore the display <span>↓</span></a><a href="#setup">How it works <span>↘</span></a></div>
+  </div>
+  <div class="planet" aria-hidden="true"><img width="780" height="620" src="globe.svg" alt=""><span class="marker">01 / EARTH</span><span class="projection">ORTHOGRAPHIC　+</span></div>
+ </section>
+ <section id="preview" class="wrap">
+  <div class="galleryHead"><div class="eyebrow"><i>01</i> Dashboard preview</div>
+  <div class="themes" role="group" aria-label="Preview a color theme">
+   <button aria-pressed="true" data-theme="Orbital">Orbital</button>
+   <button aria-pressed="false" data-theme="Ember">Ember</button>
+   <button aria-pressed="false" data-theme="Prism">Prism</button>
+  </div></div>
+  <figure>
+   <a class="screen" href="Orbital.png" data-zoom><img id="dashboard" src="Orbital.png" width="1920" height="1080" alt="GRID dashboard in Orbital with sample weather, aircraft, a seismic map, market indicators and hardware gauges"></a>
+   <figcaption><span>DEMO // NOT LIVE</span><a data-zoom id="expand" href="Orbital.png">View full size ↗</a></figcaption>
+  </figure>
+  <div class="features">
+   <article><b>01.1 / Regional</b><h2>Near you</h2><p>Follow the next 24 hours of US weather alongside reported air traffic. Set a radius from 10 to 150 nautical miles.</p></article>
+   <article><b>01.2 / Global</b><h2>Beyond the horizon</h2><p>See earthquakes, travel advisories and space weather. Bring your own news sources and follow topics in a four-row watchlist.</p></article>
+   <article><b>01.3 / Local</b><h2>Inside your PC</h2><p>Watch processor load, memory, storage and network traffic. Hardware readings stay on your computer.</p></article>
+  </div>
+ </section>
+ <section id="setup" class="wrap block">
+  <div class="eyebrow"><i>02</i> Getting started</div>
+  <div class="split"><div><h2>Choose what’s on screen.</h2>
+  <p>Pick a display, theme and units. Search for a US city or ZIP area offline, or enter coordinates anywhere. Enable regional updates when you’re ready to share the point with providers.</p>
+  <p>Start offline for system readings alone. You can change these choices anytime under <strong>// CONFIG → Privacy</strong>.</p>
+  <a class="textLink" href="privacy.html">Read the privacy policy ↗</a></div>
+  <a data-zoom href="Setup.png"><img loading="lazy" width="1920" height="1080" src="Setup.png" alt="GRID initial setup with online and offline options. Enlarge screenshot."></a></div>
+  <div class="split flip"><div><h2>Dial in the atmosphere.</h2>
+  <p>Choose from nine palettes or tune the colors yourself. Add subtle scanlines, CRT grain, a downward sweep or a hint of flicker under <strong>// CONFIG → Effects</strong>.</p>
+  <p>Overlays start off. Reduced motion keeps the textures still and suppresses flicker and sweeps.</p></div>
+  <a data-zoom href="Effects.png"><img loading="lazy" width="1920" height="1080" src="Effects.png" alt="Terminal effects and test pattern in GRID. Enlarge screenshot."></a></div>
+ </section>
+ <section id="help" class="block wrap faq">
+  <div><div class="eyebrow"><i>03</i> Support</div><h2>Common questions</h2></div>
+  <div>
+   <details open><summary>Where can I get GRID?</summary><p>GRID is in Windows preview. A public download is still in preparation. This site shows the app and its setup process.</p></details>
+   <details><summary>Do I need an account or API keys?</summary><p>No. The Windows preview includes 26 public feeds. You decide which ones to enable. No GRID sign-in is required.</p></details>
+   <details><summary>Can I use it outside the US?</summary><p>Choose Airspace only and enter coordinates with a label. Aircraft coverage depends on available reports. Weather and national indicators are US-focused.</p></details>
+   <details><summary>What do I do if a panel is blank?</summary><p>Check online and regional permissions under // CONFIG → Privacy. Then check Feeds for the last update and retry time. A missing value may reflect local coverage, provider limits or an unsupported Windows counter.</p></details>
+   <details><summary>How do I add my own headlines?</summary><p>Enable personal feeds in Privacy and apply. Under News, add a public website or RSS or Atom feed you have permission to use. Some sites don’t publish a feed. Avoid private links and URLs containing keys.</p></details>
+   <details><summary>How do I pause updates?</summary><p>Turn off online feeds in Privacy and apply. Hiding GRID in the system tray leaves enabled services running. Exit GRID to stop them all.</p></details>
+  </div>
+ </section>
+</main>
+<dialog aria-label="Screenshot viewer"><form method="dialog"><button>Close ×</button></form><div><img alt=""></div></dialog>
+<footer><div class="wrap"><div class="bar">
+ <a class="brand" href="index.html"><img src="mark.svg" alt="" width="38" height="23">GRID</a>
+ <a href="#help">Help</a><a href="privacy.html">Privacy</a><a href="#main">Back to top ↑</a></div>
+ <p>For entertainment only. Use official sources for safety, travel, financial and security decisions.</p>
+ <details class="credits"><summary>Media credits and licenses</summary>
+ <p>Dashboard images use synthetic demonstration data. GRID maps use Natural Earth via <a href="world-atlas.txt">world-atlas</a> and US Census geography via <a href="us-atlas.txt">us-atlas</a>. The decorative globe uses Natural Earth. In the Windows app, aircraft observations come from <a href="https://www.adsb.lol/docs/open-data/api">adsb.lol</a> under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. The website receives no flight feed.</p>
+ <p>Local fonts · <a href="rajdhani.txt">Rajdhani</a> and <a href="ibm-plex-mono.txt">IBM Plex Mono</a>.</p></details></div>
+</footer>
+</body></html>
