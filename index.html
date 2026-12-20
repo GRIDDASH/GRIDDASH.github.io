@@ -28,14 +28,22 @@
  </section>
  <section id="preview" class="wrap">
   <div class="galleryHead"><div class="eyebrow"><i>01</i> Dashboard preview</div>
+  <div id="pairing" aria-live="polite">Nightwave <b>//</b> Cyberpunk</div></div>
   <div class="themes" role="group" aria-label="Preview a color theme">
-   <button aria-pressed="true" data-theme="Orbital">Orbital</button>
-   <button aria-pressed="false" data-theme="Ember">Ember</button>
-   <button aria-pressed="false" data-theme="Prism">Prism</button>
-  </div></div>
+   <button aria-pressed="true" data-theme="Nightwave" data-type="Cyberpunk" style="--swatch:#28e9ff">Nightwave</button>
+   <button aria-pressed="false" data-theme="Orbital" data-type="Original" style="--swatch:#43efcf">Orbital</button>
+   <button aria-pressed="false" data-theme="Ember" data-type="Industrial" style="--swatch:#ffbc48">Ember</button>
+   <button aria-pressed="false" data-theme="Prism" data-type="Aerospace" style="--swatch:#c4abff">Prism</button>
+   <button aria-pressed="false" data-theme="Verdant Signal" data-type="Terminal" style="--swatch:#47ff81">Verdant Signal</button>
+   <button aria-pressed="false" data-theme="Phosphor" data-type="Original" style="--swatch:#76d5df">Phosphor</button>
+   <button aria-pressed="false" data-theme="Oxide" data-type="Industrial" style="--swatch:#f19b6c">Oxide</button>
+   <button aria-pressed="false" data-theme="Ion" data-type="Aerospace" style="--swatch:#75acff">Ion</button>
+   <button aria-pressed="false" data-theme="Crimson" data-type="Cyberpunk" style="--swatch:#ff819b">Crimson</button>
+   <button aria-pressed="false" data-theme="Monochrome" data-type="Terminal" style="--swatch:#ffffff">Monochrome</button>
+  </div>
   <figure>
-   <a class="screen" href="Orbital.png" data-zoom><img id="dashboard" src="Orbital.png" width="1920" height="1080" alt="GRID dashboard in Orbital with sample weather, aircraft, a seismic map, market indicators and hardware gauges"></a>
-   <figcaption><span>DEMO // NOT LIVE</span><a data-zoom id="expand" href="Orbital.png">View full size ↗</a></figcaption>
+   <a class="screen" href="Nightwave.png" data-zoom><img id="dashboard" src="Nightwave.png" width="1920" height="1080" alt="GRID dashboard in Nightwave with Cyberpunk typography, sample weather, aircraft, a seismic map, market indicators and hardware gauges"></a>
+   <figcaption><span>DEMO // NOT LIVE</span><a data-zoom id="expand" href="Nightwave.png">View full size ↗</a></figcaption>
   </figure>
   <div class="features">
    <article><b>01.1 / Regional</b><h2>Near you</h2><p>Follow the next 24 hours of US weather alongside reported air traffic. Set a radius from 10 to 150 nautical miles.</p></article>
@@ -51,12 +59,31 @@
   <a class="textLink" href="privacy.html">Read the privacy policy ↗</a></div>
   <a data-zoom href="Setup.png"><img loading="lazy" width="1920" height="1080" src="Setup.png" alt="GRID initial setup with online and offline options. Enlarge screenshot."></a></div>
   <div class="split flip"><div><h2>Dial in the atmosphere.</h2>
-  <p>Choose from nine palettes or tune the colors yourself. Add subtle scanlines, CRT grain, a downward sweep or a hint of flicker under <strong>// CONFIG → Effects</strong>.</p>
+  <p>Pair any of ten palettes with one of five typography presets. Try Nightwave with Cyberpunk, or choose Original, Aerospace, Industrial or Terminal. You can also tune the colors yourself.</p>
+  <p>Add subtle scanlines, CRT grain, a downward sweep or a hint of flicker under <strong>// CONFIG → Effects</strong>.</p>
   <p>Overlays start off. Reduced motion keeps the textures still and suppresses flicker and sweeps.</p></div>
   <a data-zoom href="Effects.png"><img loading="lazy" width="1920" height="1080" src="Effects.png" alt="Terminal effects and test pattern in GRID. Enlarge screenshot."></a></div>
  </section>
+ <section class="wrap block always" aria-labelledby="always-title">
+  <div class="eyebrow"><i>03</i> Extended use</div>
+  <h2 id="always-title">Designed to stay on.</h2>
+  <div class="signals">
+   <article><svg viewBox="0 0 72 48" aria-hidden="true"><path d="M3 38H69M3 26H14L19 18L25 32L31 7L39 36L45 21L50 26H69M6 42H24M29 42H34"/><circle cx="31" cy="7" r="2"/></svg>
+    <h3>Light on your PC</h3><p>Choose Low motion to reduce animation work. GRID pauses display updates while hidden.</p></article>
+   <article><svg viewBox="0 0 72 48" aria-hidden="true"><path d="M3 17V5H16M56 5H69V17M3 31V43H16M56 43H69V31M12 11H54V32H12Z"/><path stroke-dasharray="3 3" d="M18 16H60V37H18Z"/></svg>
+    <h3>Free screen protection</h3><p>Standard shifts the display a few pixels. OLED also dims fixed elements and caps brightness.</p></article>
+   <article><svg viewBox="0 0 72 48" aria-hidden="true"><path d="M7 18H17L32 7V41L17 30H7ZM45 16L61 32M61 16L45 32"/></svg>
+    <h3>Quiet by design</h3><p>Read the latest updates at a glance. No sounds, pop-ups or clicks required on the dashboard.</p></article>
+   <article><svg viewBox="0 0 72 48" aria-hidden="true"><path d="M17 19H55V42H17ZM25 19V14A11 11 0 0 1 47 14V19M36 31V36"/><circle cx="36" cy="28" r="3"/></svg>
+    <h3>Local controls</h3><p>Keep PC readings on your device. Decide separately whether to share a location for regional updates.</p></article>
+  </div>
+  <div class="split"><div><h2>Give the screen a break.</h2>
+   <p>In <strong>// CONFIG → Display → Screen protection</strong>, choose Custom to rotate themes, set a nighttime brightness limit or schedule brief black screens.</p>
+   <p>Click or press a key to end a break early. GRID keeps updating in the background.</p></div>
+   <a data-zoom href="Protection.png"><img loading="lazy" width="1920" height="1080" src="Protection.png" alt="Custom screen protection controls for pixel shift, scheduled dimming, theme rotation and display rest. Enlarge screenshot."></a></div>
+ </section>
  <section id="help" class="block wrap faq">
-  <div><div class="eyebrow"><i>03</i> Support</div><h2>Common questions</h2>
+  <div><div class="eyebrow"><i>04</i> Support</div><h2>Common questions</h2>
    <p>Need help with GRID?</p>
    <a class="textLink" href="mailto:griddashsupport@gmail.com">griddashsupport@gmail.com</a>
   </div>
@@ -66,6 +93,10 @@
    <details><summary>Can I use it outside the US?</summary><p>Choose Airspace only and enter coordinates with a label. Aircraft coverage depends on available reports. Weather and national indicators are US-focused.</p></details>
    <details><summary>What do I do if a panel is blank?</summary><p>Check online and regional permissions under // CONFIG → Privacy. Then check Feeds for the last update and retry time. A missing value may reflect local coverage, provider limits or an unsupported Windows counter.</p></details>
    <details><summary>How do I add my own headlines?</summary><p>Enable personal feeds in Privacy and apply. Under News, add a public website or RSS or Atom feed you have permission to use. Some sites don’t publish a feed. Avoid private links and URLs containing keys.</p></details>
+   <details><summary>Can I mix colors and fonts?</summary><p>Yes. The gallery shows ten examples. In Display, choose the palette and typography independently for 50 built-in combinations. You can also save your own color palettes.</p></details>
+   <details><summary>What does the GNHI score mean?</summary><p>GRID’s unofficial US index compares 11 national indicators with their own histories. A score of 50 is typical. Higher scores are more favorable. GRID weights each indicator equally and shows N/A until all 11 can be scored. The index is for entertainment only.</p></details>
+   <details><summary>Can GRID prevent OLED burn-in?</summary><p>No software can guarantee that. Standard is on by default. OLED and Custom offer additional ways to reduce static exposure. All four modes, including Off, are free. Keep your monitor’s own protection features enabled.</p></details>
+   <details><summary>How can I reduce CPU usage?</summary><p>Set Motion to Low or Off in Display and disable overlays in Effects. Resource use depends on your screen resolution, graphics hardware and enabled sources.</p></details>
    <details><summary>How do I pause updates?</summary><p>Turn off online feeds in Privacy and apply. Hiding GRID in the system tray leaves enabled services running. Exit GRID to stop them all.</p></details>
   </div>
  </section>

@@ -46,10 +46,22 @@ section[id]{scroll-margin-top:24px}
 i{font-style:normal;border:1px solid #387770;padding:1px 6px}
 button,summary{font:inherit;color:inherit;cursor:pointer}
 button{background:none;border:1px solid transparent;font:13px var(--mono);padding:10px 14px}
-.themes{gap:4px}
+.themes{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:16px}
+#pairing{font:13px var(--mono);color:var(--ink)}
+#pairing b{padding:0 6px}
+.themes button[data-theme=Nightwave]:before{background:linear-gradient(120deg,#28e9ff 47%,#ff50ba 48%)}
+.always>h2{font-size:clamp(40px,5vw,68px);margin:24px 0 32px}
+.signals{display:grid;grid-template-columns:repeat(4,1fr);gap:3%;padding-bottom:40px;border-bottom:1px solid var(--line)}
+.signals svg{width:66px;stroke:var(--a);stroke-width:1.6;fill:none}
+.signals h3{margin:12px 0 8px;font:700 clamp(22px,2vw,28px)/1.1 Raj,sans-serif;color:var(--ink)}
+.signals p{font-size:15px}
+@media(min-width:1180px){.themes{display:flex;justify-content:space-between}}
+@media(max-width:960px){.signals{grid-template-columns:repeat(2,1fr);gap:24px}.themes button{padding:10px 6px}}
+@media(max-width:740px){.themes{grid-template-columns:repeat(2,1fr)}.themes button{font-size:12px}}
+@media(max-width:520px){.signals{grid-template-columns:1fr;gap:20px}.signals article{display:grid;grid-template-columns:50px 1fr;gap:4px 14px}.signals svg{width:50px;grid-row:span 2}.signals h3{margin:0}}
 .themes button{display:flex;gap:9px;align-items:center;color:var(--gray)}
 .themes button:before{content:"";width:10px;height:10px;background:var(--swatch,var(--a))}
-[data-theme=Ember]{--swatch:#ffbc48}[data-theme=Prism]{--swatch:#c4abff}
+
 .themes button:is([aria-pressed=true],:hover){color:var(--ink);border-color:#406060;background:#11262a}
 .screen{padding:7px;border:1px solid #30605e;display:block;position:relative;background:#08191b;box-shadow:0 24px 64px #01090970}
 .screen:before,.screen:after{content:"";position:absolute;width:26px;height:26px;border:solid var(--a);pointer-events:none}
@@ -103,7 +115,7 @@ body:has(dialog[open]){overflow:hidden}
  .hero{display:block}.copy{max-width:none;padding:44px 0 0}.copy p{max-width:32em}
  h1{font-size:clamp(53px,14vw,84px);margin:18px 0}
  .actions{margin-top:20px;gap:21px}.planet{position:relative;transform:none;right:auto;top:auto;width:min(100%,440px);margin:-8px auto -6px}
- .galleryHead{align-items:start;gap:13px;flex-direction:column}.themes button{padding:9px 11px}
+ .galleryHead{align-items:start;gap:9px;flex-direction:column}.themes button{padding:9px 11px}
  .eyebrow,b{font-size:11px}.features,.split,.split.flip,.faq{grid-template-columns:1fr;gap:26px}
  .features{margin:26px 0 44px}.features h2{margin:8px 0}.flip div{order:0}
  .block{padding:36px 0}.split{margin-top:20px}.faq summary{font-size:16px}figcaption{font-size:10px}
