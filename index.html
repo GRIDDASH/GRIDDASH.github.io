@@ -4,7 +4,7 @@
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1">
  <meta name="theme-color" content="#061115">
- <meta name="description" content="GRID is a passive information dashboard for Windows. See weather, air traffic, world events and PC performance on one screen.">
+ <meta name="description" content="Explore GRID for Windows. Follow weather, flights and world events in Overview or switch to Systems Focus for PC performance, processes and network activity.">
  <title>GRID — Desktop observatory for Windows</title>
  <link rel="icon" href="mark.svg">
  <link rel="stylesheet" href="grid.css">
@@ -21,14 +21,19 @@
   <div class="copy">
    <div class="eyebrow"><span class="windows" aria-hidden="true"></span>Windows desktop preview</div>
    <h1 id="intro">Your desktop<br><em>observatory.</em></h1>
-   <p>Turn a second screen into a quiet, always-updating view of local weather, nearby flights, world events and your PC’s performance.</p>
-   <div class="actions"><a class="primary" href="#preview">Explore the display <span>↓</span></a><a href="#setup">How it works <span>↘</span></a></div>
+   <p>Keep weather, nearby flights and world events on your second screen. Switch to Systems Focus to see which apps are using your PC’s resources.</p>
+   <div class="actions"><a class="primary" href="#preview">Explore Overview <span>↓</span></a><a href="#systems">Systems Focus <span>↘</span></a></div>
   </div>
   <div class="planet" aria-hidden="true"><img width="780" height="620" src="globe.svg" alt=""><span class="marker">01 / EARTH</span><span class="projection">ORTHOGRAPHIC　+</span></div>
  </section>
  <section id="preview" class="wrap">
-  <div class="galleryHead"><div class="eyebrow"><i>01</i> Dashboard preview</div>
+  <div class="galleryHead" id="systems"><div class="eyebrow"><i>01</i> Dashboard preview</div>
+  <div class="profiles" role="group" aria-label="Preview a focus profile">
+   <button aria-pressed="true" data-profile="Overview"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 2h20v16H2zM2 11h20M9 2v9m6 0v7"/></svg>Overview</button>
+   <button aria-pressed="false" data-profile="Systems"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M0 11h5l3-8 5 14 4-10 2 4h5"/></svg>Systems Focus</button>
+  </div>
   <div id="pairing" aria-live="polite">Nightwave <b>//</b> Cyberpunk</div></div>
+  <noscript><style>.profiles,.themes{display:none}</style><p>View the <a class="textLink" href="Systems-Nightwave.png">Systems Focus screenshot ↗</a></p></noscript>
   <div class="themes" role="group" aria-label="Preview a color theme">
    <button aria-pressed="true" data-theme="Nightwave" data-type="Cyberpunk" style="--swatch:#28e9ff">Nightwave</button>
    <button aria-pressed="false" data-theme="Orbital" data-type="Original" style="--swatch:#43efcf">Orbital</button>
@@ -45,17 +50,22 @@
    <a class="screen" href="Nightwave.png" data-zoom><img id="dashboard" src="Nightwave.png" width="1920" height="1080" alt="GRID dashboard in Nightwave with Cyberpunk typography, sample weather, aircraft, a seismic map, market indicators and hardware gauges"></a>
    <figcaption><span>DEMO // NOT LIVE</span><a data-zoom id="expand" href="Nightwave.png">View full size ↗</a></figcaption>
   </figure>
-  <div class="features">
+  <div class="features" id="overviewInfo">
    <article><b>01.1 / Regional</b><h2>Near you</h2><p>Follow the next 24 hours of US weather alongside reported air traffic. Set a radius from 10 to 150 nautical miles.</p></article>
    <article><b>01.2 / Global</b><h2>Beyond the horizon</h2><p>See earthquakes, travel advisories and space weather. Bring your own news sources and follow topics in a four-row watchlist.</p></article>
-   <article><b>01.3 / Local</b><h2>Inside your PC</h2><p>Watch processor load, memory, storage and network traffic. Hardware readings stay on your computer.</p></article>
+   <article><b>01.3 / Local</b><h2>Inside your PC</h2><p>Check CPU, graphics, memory and network use at a glance. For a closer look, switch to <a href="#systems">Systems Focus ↑</a>.</p></article>
+  </div>
+  <div class="features" id="systemsInfo" hidden>
+   <article><b>01.1 / Processes</b><h2>What’s using the CPU?</h2><p>Compare eight process groups on a shared scale that adjusts to show small changes. Hover over a long name to read it in full.</p></article>
+   <article><b>01.2 / History</b><h2>Track a spike</h2><p>Line up a process start with up to 15 minutes of CPU, GPU and memory history. Check individual cores, GPU engines and drive activity.</p></article>
+   <article><b>01.3 / Network</b><h2>Follow the traffic</h2><p>Compare incoming and outgoing traffic. See adapter totals and your IPv4 gateway when available. A five-row watchlist keeps outside events in view.</p></article>
   </div>
  </section>
  <section id="setup" class="wrap block">
   <div class="eyebrow"><i>02</i> Getting started</div>
   <div class="split"><div><h2>Choose what’s on screen.</h2>
   <p>Pick a display, theme and units. Search for a US city or ZIP area offline, or enter coordinates anywhere. Enable regional updates when you’re ready to share the point with providers.</p>
-  <p>Start offline for system readings alone. You can change these choices anytime under <strong>// CONFIG → Privacy</strong>.</p>
+  <p>Start offline for PC readings alone. Choose <strong>Overview</strong> or <strong>Systems</strong> in <strong>// CONFIG → Display → Focus profile</strong>. You can change sharing permissions in Privacy.</p>
   <a class="textLink" href="privacy.html">Read the privacy policy ↗</a></div>
   <a data-zoom href="Setup.png"><img loading="lazy" width="1920" height="1080" src="Setup.png" alt="GRID initial setup with online and offline options. Enlarge screenshot."></a></div>
   <div class="split flip"><div><h2>Dial in the atmosphere.</h2>
@@ -82,13 +92,30 @@
    <p>Click or press a key to end a break early. GRID keeps updating in the background.</p></div>
    <a data-zoom href="Protection.png"><img loading="lazy" width="1920" height="1080" src="Protection.png" alt="Custom screen protection controls for pixel shift, scheduled dimming, theme rotation and display rest. Enlarge screenshot."></a></div>
  </section>
+ <section id="explore" class="block wrap ideas" aria-labelledby="ideas-title">
+  <div><div class="eyebrow"><i>04</i> Exploratory</div>
+   <h2 id="ideas-title">What could come next?</h2>
+   <p>Which of these would you use every day? We’re exploring these ideas for GRID. None is scheduled for release.</p>
+   <a class="textLink" href="mailto:griddashsupport@gmail.com?subject=GRID%20feature%20idea">Suggest an enhancement ↗</a>
+  </div>
+  <ul>
+   <li><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M4 6h33v28H4zM37 12h7v19a3 3 0 0 1-3 3h-4M10 13h20M10 19h8v8h-8zM23 19h7m-7 7h7"/></svg>
+    <div><h3>News Focus</h3><p>Give headlines more space and group stories by the topics you follow.</p></div></li>
+   <li><svg viewBox="0 0 48 40" aria-hidden="true"><circle cx="24" cy="20" r="16"/><circle cx="24" cy="20" r="9"/><path d="M24 20 37 5M24 0v6m0 28v6M4 20h6m28 0h6"/><circle cx="19" cy="16" r="1.5"/></svg>
+    <div><h3>Regional Focus</h3><p>See a larger map of nearby flights alongside local forecasts and weather alerts.</p></div></li>
+   <li><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M1 8h21v18H1zM26 8h21v18H26zM11 26v6m-5 0h10m21-6v6m-5 0h10M1 17h21M11 8v9m18 1h3l2-5 4 9 2-4h4"/></svg>
+    <div><h3>One profile per monitor</h3><p>Keep Overview on one display and watch your PC in Systems Focus on another.</p></div></li>
+  </ul>
+ </section>
  <section id="help" class="block wrap faq">
-  <div><div class="eyebrow"><i>04</i> Support</div><h2>Common questions</h2>
+  <div><div class="eyebrow"><i>05</i> Support</div><h2>Common questions</h2>
    <p>Need help with GRID?</p>
    <a class="textLink" href="mailto:griddashsupport@gmail.com">griddashsupport@gmail.com</a>
   </div>
   <div>
    <details open><summary>Where can I get GRID?</summary><p>GRID is in Windows preview. A public download is still in preparation. This site shows the app and its setup process.</p></details>
+   <details><summary>How do I switch to Systems Focus?</summary><p>Open // CONFIG → Display → Focus profile, select Systems and choose Apply &amp; close. Windows readings must be enabled in Privacy. With Standard motion, panels refresh in a short sequence from the same sample. Choose Overview to return to the default dashboard and stop detailed sampling.</p></details>
+   <details><summary>Can anyone else see my processes?</summary><p>GRID keeps process names, IDs and gateway details in memory on your PC. They can be visible in screenshots and screen shares. Switch to Overview before sharing if you want to hide those details.</p></details>
    <details><summary>Do I need an account or API keys?</summary><p>No. The Windows preview includes 26 public feeds. You decide which ones to enable. No GRID sign-in is required.</p></details>
    <details><summary>Can I use it outside the US?</summary><p>Choose Airspace only and enter coordinates with a label. Aircraft coverage depends on available reports. Weather and national indicators are US-focused.</p></details>
    <details><summary>What do I do if a panel is blank?</summary><p>Check online and regional permissions under // CONFIG → Privacy. Then check Feeds for the last update and retry time. A missing value may reflect local coverage, provider limits or an unsupported Windows counter.</p></details>
@@ -104,7 +131,7 @@
 <dialog aria-label="Screenshot viewer"><form method="dialog"><button>Close ×</button></form><div><img alt=""></div></dialog>
 <footer><div class="wrap"><div class="bar">
  <a class="brand" href="index.html"><img src="mark.svg" alt="" width="38" height="23">GRID</a>
- <a href="#help">Help</a><a href="privacy.html">Privacy</a><a href="#main">Back to top ↑</a></div>
+ <a href="#explore">Ideas</a><a href="#help">Help</a><a href="privacy.html">Privacy</a><a href="#main">Back to top ↑</a></div>
  <p>For entertainment only. Use official sources for safety, travel, financial and security decisions.</p>
  <details class="credits"><summary>Media credits and licenses</summary>
  <p>Dashboard images use synthetic demonstration data. GRID maps use Natural Earth via <a href="world-atlas.txt">world-atlas</a> and US Census geography via <a href="us-atlas.txt">us-atlas</a>. The decorative globe uses Natural Earth. In the Windows app, aircraft observations come from <a href="https://www.adsb.lol/docs/open-data/api">adsb.lol</a> under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. The website receives no flight feed.</p>
