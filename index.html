@@ -4,8 +4,32 @@
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1">
  <meta name="theme-color" content="#061115">
- <meta name="description" content="Explore GRID for Windows. Follow weather, flights and world events in Overview or switch to Systems Focus for PC performance, processes and network activity.">
- <title>GRID — Desktop observatory for Windows</title>
+ <title>GRID — Sci-Fi Desktop Dashboard &amp; PC Monitor for Windows</title>
+ <meta name="description" content="Turn your second monitor into a sci-fi dashboard for Windows. Preview GRID with PC performance, weather, nearby flights, headlines and world events.">
+ <link rel="canonical" href="https://griddash.github.io/">
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="GRID">
+ <meta property="og:url" content="https://griddash.github.io/">
+ <meta property="og:title" content="GRID — Sci-Fi Desktop Dashboard &amp; PC Monitor for Windows">
+ <meta property="og:description" content="Turn your second monitor into a sci-fi dashboard for Windows. Preview GRID with PC performance, weather, nearby flights, headlines and world events.">
+ <meta property="og:image" content="https://griddash.github.io/grid-desktop-dashboard.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="GRID desktop observatory for Windows with a glowing globe of Earth">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="GRID — Sci-Fi Desktop Dashboard &amp; PC Monitor for Windows">
+ <meta name="twitter:description" content="Turn your second monitor into a sci-fi dashboard for Windows. Preview GRID with PC performance, weather, nearby flights, headlines and world events.">
+ <meta name="twitter:image" content="https://griddash.github.io/grid-desktop-dashboard.png">
+ <meta name="twitter:image:alt" content="GRID desktop observatory for Windows with a glowing globe of Earth">
+ <script type="application/ld+json">
+ {
+  "@context":"https://schema.org",
+  "@graph":[
+   {"@type":"WebSite","@id":"https://griddash.github.io/#site","name":"GRID","alternateName":"GRID - Desktop Observatory","url":"https://griddash.github.io/","inLanguage":"en"},
+   {"@type":"SoftwareApplication","@id":"https://griddash.github.io/#app","name":"GRID - Desktop Observatory","alternateName":"GRID","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 11","processorRequirements":"x64","softwareRequirements":"Microsoft Edge WebView2 Runtime","url":"https://griddash.github.io/","image":"https://griddash.github.io/grid-desktop-dashboard.png","screenshot":["https://griddash.github.io/Nightwave.png","https://griddash.github.io/Systems-Phosphor.png"],"description":"A Windows dashboard for a second screen. Preview weather, flights and events in Overview or check PC performance in Systems Focus."}
+  ]
+ }
+ </script>
  <link rel="icon" href="mark.svg">
  <link rel="stylesheet" href="grid.css">
  <script defer src="grid.js"></script>
@@ -19,9 +43,9 @@
 <main id="main">
  <section class="hero wrap" aria-labelledby="intro">
   <div class="copy">
-   <div class="eyebrow"><span class="windows" aria-hidden="true"></span>Windows desktop preview</div>
+   <div class="eyebrow introLine"><span class="windows" aria-hidden="true"></span>Windows 11 preview <a href="grid-tour.mp4" id="watch" aria-label="Watch the 18-second GRID demo with music"><span aria-hidden="true">▶</span> 18s tour</a></div>
    <h1 id="intro">Your desktop<br><em>observatory.</em></h1>
-   <p>Keep weather, nearby flights and world events on your second screen. Switch to Systems Focus to see which apps are using your PC’s resources.</p>
+   <p>Turn your second monitor into a sci-fi command center. Track weather, flights and world events, or see which apps are using your CPU and memory.</p>
    <div class="actions"><a class="primary" href="#preview">Explore Overview <span>↓</span></a><a href="#systems">Systems Focus <span>↘</span></a></div>
   </div>
   <div class="planet" aria-hidden="true"><img width="780" height="620" src="globe.svg" alt=""><span class="marker">01 / EARTH</span><span class="projection">ORTHOGRAPHIC　+</span></div>
@@ -66,12 +90,13 @@
   <div class="split"><div><h2>Choose what’s on screen.</h2>
   <p>Pick a display, theme and units. Search for a US city or ZIP area offline, or enter coordinates anywhere. Enable regional updates when you’re ready to share the point with providers.</p>
   <p>Start offline for PC readings alone. Choose <strong>Overview</strong> or <strong>Systems</strong> in <strong>// CONFIG → Display → Focus profile</strong>. You can change sharing permissions in Privacy.</p>
-  <a class="textLink" href="privacy.html">Read the privacy policy ↗</a></div>
+  <a class="textLink" href="second-monitor-dashboard.html">Set up a second monitor ↗</a></div>
   <a data-zoom href="Setup.png"><img loading="lazy" width="1920" height="1080" src="Setup.png" alt="GRID initial setup with online and offline options. Enlarge screenshot."></a></div>
   <div class="split flip"><div><h2>Dial in the atmosphere.</h2>
   <p>Pair any of ten palettes with one of five typography presets. Try Nightwave with Cyberpunk, or choose Original, Aerospace, Industrial or Terminal. You can also tune the colors yourself.</p>
   <p>Add subtle scanlines, CRT grain, a downward sweep or a hint of flicker under <strong>// CONFIG → Effects</strong>.</p>
-  <p>Overlays start off. Reduced motion keeps the textures still and suppresses flicker and sweeps.</p></div>
+  <p>Overlays start off. Reduced motion keeps the textures still and suppresses flicker and sweeps.</p>
+  <a class="textLink" href="sci-fi-desktop.html">Explore sci-fi desktop styles ↗</a></div>
   <a data-zoom href="Effects.png"><img loading="lazy" width="1920" height="1080" src="Effects.png" alt="Terminal effects and test pattern in GRID. Enlarge screenshot."></a></div>
  </section>
  <section class="wrap block always" aria-labelledby="always-title">
@@ -113,8 +138,9 @@
    <a class="textLink" href="mailto:griddashsupport@gmail.com">griddashsupport@gmail.com</a>
   </div>
   <div>
-   <details open><summary>Where can I get GRID?</summary><p>GRID is in Windows preview. A public download is still in preparation. This site shows the app and its setup process.</p></details>
-   <details><summary>How do I switch to Systems Focus?</summary><p>Open // CONFIG → Display → Focus profile, select Systems and choose Apply &amp; close. Windows readings must be enabled in Privacy. With Standard motion, panels refresh in a short sequence from the same sample. Choose Overview to return to the default dashboard and stop detailed sampling.</p></details>
+   <details open><summary>Where can I get GRID?</summary><p>GRID is in preview for Windows 11 x64 with Microsoft Edge WebView2. A public download is still in preparation. This site shows the app and its setup process.</p></details>
+   <details><summary>Can I use GRID as a live wallpaper alternative?</summary><p>For a spare screen, yes. Run GRID fullscreen for a sci-fi display with real PC readings, or keep it in a window. Your desktop background stays in place. GRID runs as a Windows app without a screensaver or in-game overlay.</p></details>
+   <details><summary>How do I switch to Systems Focus?</summary><p>Open // CONFIG → Display → Focus profile, select Systems and choose Apply &amp; close. Windows readings must be enabled in Privacy. With Standard motion, panels refresh in a short sequence from the same sample. Choose Overview to return to the default dashboard and stop detailed sampling. <a href="pc-system-monitor.html">Read the PC monitoring guide ↗</a></p></details>
    <details><summary>Can anyone else see my processes?</summary><p>GRID keeps process names, IDs and gateway details in memory on your PC. They can be visible in screenshots and screen shares. Switch to Overview before sharing if you want to hide those details.</p></details>
    <details><summary>Do I need an account or API keys?</summary><p>No. The Windows preview includes 26 public feeds. You decide which ones to enable. No GRID sign-in is required.</p></details>
    <details><summary>Can I use it outside the US?</summary><p>Choose Airspace only and enter coordinates with a label. Aircraft coverage depends on available reports. Weather and national indicators are US-focused.</p></details>
@@ -129,11 +155,19 @@
  </section>
 </main>
 <dialog aria-label="Screenshot viewer"><form method="dialog"><button>Close ×</button></form><div><img alt=""></div></dialog>
+<dialog id="tour" aria-label="GRID video tour">
+ <form method="dialog"><button>Close ×</button></form>
+ <video controls playsinline preload="none" aria-label="GRID for Windows, 18-second demonstration" aria-describedby="synopsis">
+  <track kind="captions" srclang="en" label="English" data-src="grid-tour.vtt">
+ </video>
+ <details><summary>Tour transcript</summary><p id="synopsis">Soft electronic music plays. A teal globe introduces GRID. In Nightwave, Overview shows weather, aircraft and a world map. Systems Focus compares example processes with memory and network charts. Ember, Verdant Signal and Prism show three of ten palettes, each paired with one of five type styles. The globe returns as the music fades. All readings are examples.</p></details>
+</dialog>
 <footer><div class="wrap"><div class="bar">
  <a class="brand" href="index.html"><img src="mark.svg" alt="" width="38" height="23">GRID</a>
+ <a href="second-monitor-dashboard.html">Second monitor</a><a href="sci-fi-desktop.html">Sci-fi themes</a><a href="pc-system-monitor.html">PC monitor</a>
  <a href="#explore">Ideas</a><a href="#help">Help</a><a href="privacy.html">Privacy</a><a href="#main">Back to top ↑</a></div>
  <p>For entertainment only. Use official sources for safety, travel, financial and security decisions.</p>
- <details class="credits"><summary>Media credits and licenses</summary>
+ <details class="credits" id="credits"><summary>Media credits and licenses</summary>
  <p>Dashboard images use synthetic demonstration data. GRID maps use Natural Earth via <a href="world-atlas.txt">world-atlas</a> and US Census geography via <a href="us-atlas.txt">us-atlas</a>. The decorative globe uses Natural Earth. In the Windows app, aircraft observations come from <a href="https://www.adsb.lol/docs/open-data/api">adsb.lol</a> under <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. The website receives no flight feed.</p>
  <p>Local fonts · <a href="rajdhani.txt">Rajdhani</a> and <a href="ibm-plex-mono.txt">IBM Plex Mono</a>.</p></details></div>
 </footer>

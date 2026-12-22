@@ -21,6 +21,10 @@ nav a{padding:12px 0}
 .copy{padding:56px 0;max-width:50%}
 .eyebrow,b,figcaption,small{font:12px/1.5 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--a)}
 .eyebrow{gap:13px}
+.introLine{gap:10px;flex-wrap:wrap}
+#watch{display:inline-flex;align-items:center;gap:8px;min-height:32px;margin-left:6px;padding-left:16px;border-left:1px solid #387770;color:var(--ink)}
+#watch span,.faq p a{color:var(--a)}
+#watch:hover,.faq p a:hover{text-decoration:underline}
 .windows{width:15px;height:15px;display:inline-block;background:linear-gradient(90deg,transparent 46%,#061014 46% 54%,transparent 54%),linear-gradient(transparent 46%,#061014 46% 54%,transparent 54%),currentColor}
 h1,h2{font-family:Raj,"Arial Narrow",sans-serif;line-height:.96}
 h1{font-size:clamp(72px,7.85vw,113px);letter-spacing:-.052em;margin:23px 0 21px}
@@ -124,6 +128,18 @@ dialog form{text-align:right}
 dialog button{color:var(--a)}
 dialog div{overflow:auto;max-height:calc(95dvh - 46px)}
 dialog img{width:100%;min-width:1130px;display:block}
+#tour{width:min(94vw,1280px);overflow:auto}
+#tour video{display:block;background:#040d10;width:100%;aspect-ratio:16/9;max-height:calc(94dvh - 110px)}
+#tour details{padding:12px 20px;font-size:14px}
+#tour summary{color:var(--a)}
+.guide{padding-top:36px;padding-bottom:36px}
+.guide h1{font-size:clamp(46px,5vw,73px);line-height:1}
+.guide .features{margin-bottom:54px}
+.guide .split{margin-top:30px}
+.guide .split>div{min-width:0}
+.guide .screen img{border:0}
+.guide .block{padding-bottom:18px}
+.guide .textLink{max-width:100%}
 body:has(dialog[open]){overflow:hidden}
 @media(max-width:960px){
  .wrap{width:91%}.copy{max-width:54%}.copy p{font-size:16px}.actions{gap:17px;font-size:12px}.primary{padding:13px}

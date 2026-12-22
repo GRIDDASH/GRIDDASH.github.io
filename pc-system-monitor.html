@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#061115">
+ <title>PC System Monitor for Windows 11 | GRID Systems Focus</title>
+ <meta name="description" content="Follow CPU, GPU, memory, drives and network traffic in Systems Focus. Use process groups and local history to investigate a busy PC on a second screen.">
+ <link rel="canonical" href="https://griddash.github.io/pc-system-monitor.html">
+ <meta property="og:type" content="website">
+ <meta property="og:site_name" content="GRID">
+ <meta property="og:url" content="https://griddash.github.io/pc-system-monitor.html">
+ <meta property="og:title" content="PC System Monitor for Windows 11 | GRID Systems Focus">
+ <meta property="og:description" content="Follow CPU, GPU, memory, drives and network traffic in Systems Focus. Use process groups and local history to investigate a busy PC on a second screen.">
+ <meta property="og:image" content="https://griddash.github.io/grid-desktop-dashboard.png">
+ <meta property="og:image:width" content="1200">
+ <meta property="og:image:height" content="630">
+ <meta property="og:image:alt" content="GRID desktop observatory for Windows with a glowing globe of Earth">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="PC System Monitor for Windows 11 | GRID Systems Focus">
+ <meta name="twitter:description" content="Follow CPU, GPU, memory, drives and network traffic in Systems Focus. Use process groups and local history to investigate a busy PC on a second screen.">
+ <meta name="twitter:image" content="https://griddash.github.io/grid-desktop-dashboard.png">
+ <meta name="twitter:image:alt" content="GRID desktop observatory for Windows with a glowing globe of Earth">
+ <link rel="icon" href="mark.svg">
+ <link rel="stylesheet" href="grid.css">
+ <script defer src="grid.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+ <a class="brand" href="index.html" aria-label="GRID home"><img src="mark.svg" alt="" width="47" height="27">GRID</a>
+ <nav aria-label="Main"><a href="index.html#preview">Preview</a><a href="index.html#setup">Setup</a><a href="index.html#help">Help</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main class="wrap guide" id="main">
+ <section class="split">
+  <div><div class="eyebrow"><i>03</i> Windows 11 preview</div>
+   <h1>A PC system<br><em>monitor.</em></h1>
+   <p>Which app got busy when the fans spun up? Systems Focus puts Windows process groups alongside CPU, GPU, memory, disk and network charts. Keep that view on your second screen while you work.</p>
+   <a class="textLink" href="index.html#systems">Preview Systems Focus ↗</a></div>
+  <figure><a class="screen" href="Systems-Phosphor.png" data-zoom><img src="Systems-Phosphor.png" width="1920" height="1080" alt="Systems Focus in Phosphor with a sample Render process, core loads, memory chart and network traffic. Enlarge screenshot."></a>
+   <figcaption><span>DEMO // NOT LIVE</span>Enlarge image ↗</figcaption></figure>
+ </section>
+ <div class="features">
+  <article><b>03.1 / Step 1</b><h2>Find the spike</h2><p>Turn on Windows readings in <strong>Privacy</strong>. In <strong>Display → Focus profile</strong>, choose Systems and apply. The graphs build up to 15 minutes of history while the profile is active.</p></article>
+  <article><b>03.2 / Step 2</b><h2>Compare processes</h2><p>In the example, Render heads the CPU list. Compare the eight groups on the same scale, then check individual cores and GPU engines. Look for process starts near the spike in the event log.</p></article>
+  <article><b>03.3 / Step 3</b><h2>Check transfers</h2><p>For a download, compare the receive graph with disk writes. The network panel reports the adapter’s traffic. It cannot tell you which app owns each transfer. Missing counters may reflect hardware support.</p></article>
+ </div>
+ <section class="split flip block">
+  <div><h2>Keep PC readings local.</h2>
+   <p>You can start offline and still use Systems Focus. With Windows readings enabled, the PC panels work independently of weather, headlines and other online feeds. You don’t need a GRID account or API key.</p>
+   <p>Names, process IDs and gateway details can appear in screenshots. Switch back to Overview before a screen share to hide the detailed process list and stop detailed sampling.</p>
+   <a class="textLink" href="second-monitor-dashboard.html">Plan a second monitor setup ↗</a></div>
+  <figure><a class="screen" href="Setup.png" data-zoom><img loading="lazy" src="Setup.png" width="1920" height="1080" alt="First launch display and privacy controls with optional regional settings. Enlarge screenshot."></a>
+   <figcaption><span>DEMO // NOT LIVE</span>Enlarge image ↗</figcaption></figure>
+ </section>
+</main>
+<dialog aria-label="Screenshot viewer"><form method="dialog"><button>Close ×</button></form><div><img alt=""></div></dialog>
+<footer><div class="wrap"><div class="bar">
+ <a class="brand" href="index.html"><img src="mark.svg" alt="" width="38" height="23">GRID</a>
+ <a href="index.html#help">Help</a><a href="privacy.html">Privacy</a><a href="index.html#credits">Media credits</a><a href="#main">Back to top ↑</a></div>
+ <p>GRID is in Windows preview. Screens show demonstration data. For entertainment only.</p></div>
+</footer>
+</body></html>
