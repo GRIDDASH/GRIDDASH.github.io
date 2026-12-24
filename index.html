@@ -4,29 +4,29 @@
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1">
  <meta name="theme-color" content="#061115">
- <title>GRID — Sci-Fi Desktop Dashboard &amp; PC Monitor for Windows</title>
- <meta name="description" content="Turn your second monitor into a sci-fi dashboard for Windows. Preview GRID with PC performance, weather, nearby flights, headlines and world events.">
+ <title>GRID - Sci-Fi Dashboard &amp; System Monitor for Windows</title>
+ <meta name="description" content="Explore a sci-fi dashboard for Windows 11. See PC performance, weather and flights, compare Compact widgets and a news ticker, or plan a second monitor setup.">
  <link rel="canonical" href="https://griddash.github.io/">
  <meta property="og:type" content="website">
  <meta property="og:site_name" content="GRID">
  <meta property="og:url" content="https://griddash.github.io/">
- <meta property="og:title" content="GRID — Sci-Fi Desktop Dashboard &amp; PC Monitor for Windows">
- <meta property="og:description" content="Turn your second monitor into a sci-fi dashboard for Windows. Preview GRID with PC performance, weather, nearby flights, headlines and world events.">
+ <meta property="og:title" content="GRID - Sci-Fi Dashboard &amp; System Monitor for Windows">
+ <meta property="og:description" content="Explore a sci-fi dashboard for Windows 11. See PC performance, weather and flights, compare Compact widgets and a news ticker, or plan a second monitor setup.">
  <meta property="og:image" content="https://griddash.github.io/grid-desktop-dashboard.png">
  <meta property="og:image:width" content="1200">
  <meta property="og:image:height" content="630">
  <meta property="og:image:alt" content="GRID desktop observatory for Windows with a glowing globe of Earth">
  <meta name="twitter:card" content="summary_large_image">
- <meta name="twitter:title" content="GRID — Sci-Fi Desktop Dashboard &amp; PC Monitor for Windows">
- <meta name="twitter:description" content="Turn your second monitor into a sci-fi dashboard for Windows. Preview GRID with PC performance, weather, nearby flights, headlines and world events.">
+ <meta name="twitter:title" content="GRID - Sci-Fi Dashboard &amp; System Monitor for Windows">
+ <meta name="twitter:description" content="Explore a sci-fi dashboard for Windows 11. See PC performance, weather and flights, compare Compact widgets and a news ticker, or plan a second monitor setup.">
  <meta name="twitter:image" content="https://griddash.github.io/grid-desktop-dashboard.png">
  <meta name="twitter:image:alt" content="GRID desktop observatory for Windows with a glowing globe of Earth">
  <script type="application/ld+json">
  {
   "@context":"https://schema.org",
   "@graph":[
-   {"@type":"WebSite","@id":"https://griddash.github.io/#site","name":"GRID","alternateName":"GRID - Desktop Observatory","url":"https://griddash.github.io/","inLanguage":"en"},
-   {"@type":"SoftwareApplication","@id":"https://griddash.github.io/#app","name":"GRID - Desktop Observatory","alternateName":"GRID","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 11","processorRequirements":"x64","softwareRequirements":"Microsoft Edge WebView2 Runtime","url":"https://griddash.github.io/","image":"https://griddash.github.io/grid-desktop-dashboard.png","screenshot":["https://griddash.github.io/Nightwave.png","https://griddash.github.io/Systems-Phosphor.png"],"description":"A Windows dashboard for a second screen. Preview weather, flights and events in Overview or check PC performance in Systems Focus."}
+   {"@type":"WebSite","@id":"https://griddash.github.io/#site","name":"GRID","alternateName":"GRID - Sci-Fi Dashboard & System Monitor","url":"https://griddash.github.io/","inLanguage":"en"},
+   {"@type":"SoftwareApplication","@id":"https://griddash.github.io/#app","name":"GRID - Sci-Fi Dashboard & System Monitor","alternateName":"GRID","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 11","processorRequirements":"x64","softwareRequirements":"Microsoft Edge WebView2 Runtime","url":"https://griddash.github.io/","image":"https://griddash.github.io/grid-desktop-dashboard.png","screenshot":["https://griddash.github.io/Nightwave.png","https://griddash.github.io/Systems-Phosphor.png","https://griddash.github.io/Compact-Ember.png","https://griddash.github.io/Ticker-Nightwave.png"],"description":"A sci-fi dashboard and system monitor for Windows 11. Explore Overview, Systems Focus, Compact widgets and a news ticker on one or two displays."}
   ]
  }
  </script>
@@ -45,19 +45,21 @@
   <div class="copy">
    <div class="eyebrow introLine"><span class="windows" aria-hidden="true"></span>Windows 11 preview <a href="grid-tour.mp4" id="watch" aria-label="Watch the 18-second GRID demo with music"><span aria-hidden="true">▶</span> 18s tour</a></div>
    <h1 id="intro">Your desktop<br><em>observatory.</em></h1>
-   <p>Turn your second monitor into a sci-fi command center. Track weather, flights and world events, or see which apps are using your CPU and memory.</p>
+   <p>Turn a spare screen into a sci-fi dashboard for weather, flights and PC activity. Short on space? Keep just a few widgets or a news ticker beside your work.</p>
    <div class="actions"><a class="primary" href="#preview">Explore Overview <span>↓</span></a><a href="#systems">Systems Focus <span>↘</span></a></div>
   </div>
   <div class="planet" aria-hidden="true"><img width="780" height="620" src="globe.svg" alt=""><span class="marker">01 / EARTH</span><span class="projection">ORTHOGRAPHIC　+</span></div>
  </section>
  <section id="preview" class="wrap">
-  <div class="galleryHead" id="systems"><div class="eyebrow"><i>01</i> Dashboard preview</div>
+  <div class="galleryHead" id="systems"><span class="anchor" id="compact"></span><span class="anchor" id="ticker"></span><div class="eyebrow"><i>01</i> Dashboard preview</div>
   <div class="profiles" role="group" aria-label="Preview a focus profile">
    <button aria-pressed="true" data-profile="Overview"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 2h20v16H2zM2 11h20M9 2v9m6 0v7"/></svg>Overview</button>
    <button aria-pressed="false" data-profile="Systems"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M0 11h5l3-8 5 14 4-10 2 4h5"/></svg>Systems Focus</button>
+   <button aria-pressed="false" data-profile="Compact"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 2h12v7H2zM17 2h5v7h-5zM2 12h5v6H2zM10 12h12v6H10z"/></svg>Compact</button>
+   <button aria-pressed="false" data-profile="Ticker"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M1 5h22v10H1zM4 10h4m2 0h10"/></svg>Ticker</button>
   </div>
   <div id="pairing" aria-live="polite">Nightwave <b>//</b> Cyberpunk</div></div>
-  <noscript><style>.profiles,.themes{display:none}</style><p>View the <a class="textLink" href="Systems-Nightwave.png">Systems Focus screenshot ↗</a></p></noscript>
+  <noscript><style>.profiles,.themes{display:none}</style><p>View the <a class="textLink" href="Systems-Nightwave.png">Systems Focus ↗</a> · <a class="textLink" href="Compact-Ember.png">Compact ↗</a> · <a class="textLink" href="Ticker-Nightwave.png">Ticker ↗</a></p></noscript>
   <div class="themes" role="group" aria-label="Preview a color theme">
    <button aria-pressed="true" data-theme="Nightwave" data-type="Cyberpunk" style="--swatch:#28e9ff">Nightwave</button>
    <button aria-pressed="false" data-theme="Orbital" data-type="Original" style="--swatch:#43efcf">Orbital</button>
@@ -72,7 +74,7 @@
   </div>
   <figure>
    <a class="screen" href="Nightwave.png" data-zoom><img id="dashboard" src="Nightwave.png" width="1920" height="1080" alt="GRID dashboard in Nightwave with Cyberpunk typography, sample weather, aircraft, a seismic map, market indicators and hardware gauges"></a>
-   <figcaption><span>DEMO // NOT LIVE</span><a data-zoom id="expand" href="Nightwave.png">View full size ↗</a></figcaption>
+   <figcaption><span>DEMO // NOT LIVE</span><a id="edition" href="#editions" aria-live="polite">Free Overview · Premium styling</a><a data-zoom id="expand" href="Nightwave.png">View full size ↗</a></figcaption>
   </figure>
   <div class="features" id="overviewInfo">
    <article><b>01.1 / Regional</b><h2>Near you</h2><p>Follow the next 24 hours of US weather alongside reported air traffic. Set a radius from 10 to 150 nautical miles.</p></article>
@@ -84,17 +86,32 @@
    <article><b>01.2 / History</b><h2>Track a spike</h2><p>Line up a process start with up to 15 minutes of CPU, GPU and memory history. Check individual cores, GPU engines and drive activity.</p></article>
    <article><b>01.3 / Network</b><h2>Follow the traffic</h2><p>Compare incoming and outgoing traffic. See adapter totals and your IPv4 gateway when available. A five-row watchlist keeps outside events in view.</p></article>
   </div>
+  <div class="features" id="compactInfo" hidden>
+   <article><b>01.1 / Widgets</b><h2>Keep just the essentials</h2><p>Pair CPU and memory with network traffic during a download. Add weather or headlines if you have space.</p></article>
+   <article><b>01.2 / Sizing</b><h2>Fit the window</h2><p>Give a favorite widget more width. Resize the window and the grid rearranges around the available space.</p></article>
+   <article><b>01.3 / Companion</b><h2>Split the view</h2><p>Leave Overview on a spare display. Keep a smaller set of instruments beside the work on your main screen.</p></article>
+  </div>
+  <div class="features" id="tickerInfo" hidden>
+   <article><b>01.1 / Density</b><h2>Pick a strip</h2><p>Shown from top to bottom, Standard uses larger text, Slim saves vertical space and Dual shows two rows with separate source choices.</p></article>
+   <article><b>01.2 / Playback</b><h2>Catch a headline</h2><p>Hover or focus to hold a story. Step through the queue or open a linked story in your browser. Low and Off motion keep the text still.</p></article>
+   <article><b>01.3 / Position</b><h2>Save desk space</h2><p>Dock the ticker at the top or bottom of a screen. Windows can reserve the strip for GRID and hide it when a fullscreen app takes over.</p></article>
+  </div>
  </section>
  <section id="setup" class="wrap block">
   <div class="eyebrow"><i>02</i> Getting started</div>
   <div class="split"><div><h2>Choose what’s on screen.</h2>
   <p>Pick a display, theme and units. Search for a US city or ZIP area offline, or enter coordinates anywhere. Enable regional updates when you’re ready to share the point with providers.</p>
-  <p>Start offline for PC readings alone. Choose <strong>Overview</strong> or <strong>Systems</strong> in <strong>// CONFIG → Display → Focus profile</strong>. You can change sharing permissions in Privacy.</p>
+  <p>Start offline for PC readings alone. Pick a profile under <strong>// CONFIG → Profile &amp; layout</strong>. Change permissions for both windows in <strong>General &amp; privacy</strong>.</p>
   <a class="textLink" href="second-monitor-dashboard.html">Set up a second monitor ↗</a></div>
   <a data-zoom href="Setup.png"><img loading="lazy" width="1920" height="1080" src="Setup.png" alt="GRID initial setup with online and offline options. Enlarge screenshot."></a></div>
-  <div class="split flip"><div><h2>Dial in the atmosphere.</h2>
-  <p>Pair any of ten palettes with one of five typography presets. Try Nightwave with Cyberpunk, or choose Original, Aerospace, Industrial or Terminal. You can also tune the colors yourself.</p>
-  <p>Add subtle scanlines, CRT grain, a downward sweep or a hint of flicker under <strong>// CONFIG → Effects</strong>.</p>
+  <div class="split flip" id="editions"><div><h2>One screen or two.</h2>
+  <p><strong>GRID Basic</strong> is free. It puts Overview on any one monitor. Keep all feeds, your watchlist and all screen protection options. Choose Phosphor or Ember with Original type.</p>
+  <p><strong>GRID Premium</strong> adds Systems Focus, Compact widgets, Ticker and an independent companion display. One lifetime purchase covers all current and future Premium features.</p>
+  <a class="textLink" href="#trial">How the seven-day layout preview works ↓</a></div>
+  <a data-zoom href="Companion.png"><img loading="lazy" width="1920" height="1080" src="Companion.png" alt="Example two-monitor layout with Nightwave Overview and Phosphor Systems Focus. Enlarge image."></a></div>
+  <div class="split"><div><h2>Dial in the atmosphere.</h2>
+  <p>With Premium, pair any of ten palettes with one of five typography presets. Try Nightwave with Cyberpunk, or choose Original, Aerospace, Industrial or Terminal. You can also tune the colors yourself.</p>
+  <p>Add subtle scanlines, CRT grain, a downward sweep or a hint of flicker under <strong>// CONFIG → Motion &amp; effects</strong>.</p>
   <p>Overlays start off. Reduced motion keeps the textures still and suppresses flicker and sweeps.</p>
   <a class="textLink" href="sci-fi-desktop.html">Explore sci-fi desktop styles ↗</a></div>
   <a data-zoom href="Effects.png"><img loading="lazy" width="1920" height="1080" src="Effects.png" alt="Terminal effects and test pattern in GRID. Enlarge screenshot."></a></div>
@@ -113,14 +130,14 @@
     <h3>Local controls</h3><p>Keep PC readings on your device. Decide separately whether to share a location for regional updates.</p></article>
   </div>
   <div class="split"><div><h2>Give the screen a break.</h2>
-   <p>In <strong>// CONFIG → Display → Screen protection</strong>, choose Custom to rotate themes, set a nighttime brightness limit or schedule brief black screens.</p>
+   <p>In <strong>// CONFIG → Screen protection</strong>, choose Custom to rotate themes, set a nighttime brightness limit or schedule brief black screens.</p>
    <p>Click or press a key to end a break early. GRID keeps updating in the background.</p></div>
    <a data-zoom href="Protection.png"><img loading="lazy" width="1920" height="1080" src="Protection.png" alt="Custom screen protection controls for pixel shift, scheduled dimming, theme rotation and display rest. Enlarge screenshot."></a></div>
  </section>
  <section id="explore" class="block wrap ideas" aria-labelledby="ideas-title">
   <div><div class="eyebrow"><i>04</i> Exploratory</div>
    <h2 id="ideas-title">What could come next?</h2>
-   <p>Which of these would you use every day? We’re exploring these ideas for GRID. None is scheduled for release.</p>
+   <p>Which of these would you use every day? These are ideas only. None is scheduled for release.</p>
    <a class="textLink" href="mailto:griddashsupport@gmail.com?subject=GRID%20feature%20idea">Suggest an enhancement ↗</a>
   </div>
   <ul>
@@ -128,8 +145,8 @@
     <div><h3>News Focus</h3><p>Give headlines more space and group stories by the topics you follow.</p></div></li>
    <li><svg viewBox="0 0 48 40" aria-hidden="true"><circle cx="24" cy="20" r="16"/><circle cx="24" cy="20" r="9"/><path d="M24 20 37 5M24 0v6m0 28v6M4 20h6m28 0h6"/><circle cx="19" cy="16" r="1.5"/></svg>
     <div><h3>Regional Focus</h3><p>See a larger map of nearby flights alongside local forecasts and weather alerts.</p></div></li>
-   <li><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M1 8h21v18H1zM26 8h21v18H26zM11 26v6m-5 0h10m21-6v6m-5 0h10M1 17h21M11 8v9m18 1h3l2-5 4 9 2-4h4"/></svg>
-    <div><h3>One profile per monitor</h3><p>Keep Overview on one display and watch your PC in Systems Focus on another.</p></div></li>
+   <li><svg viewBox="0 0 48 40" aria-hidden="true"><path d="M4 4v32h40M10 30l9-13 7 7 16-17M31 7h11v11"/></svg>
+    <div><h3>Markets Focus</h3><p>Compare longer-term trends in economic indicators across countries.</p></div></li>
   </ul>
  </section>
  <section id="help" class="block wrap faq">
@@ -139,18 +156,21 @@
   </div>
   <div>
    <details open><summary>Where can I get GRID?</summary><p>GRID is in preview for Windows 11 x64 with Microsoft Edge WebView2. A public download is still in preparation. This site shows the app and its setup process.</p></details>
+   <details id="trial"><summary>What can I try for seven days?</summary><p>In the Store edition, open // CONFIG → GRID Premium → Try Premium layouts. This starts seven days of access to all profiles and the companion display, with no payment or automatic renewal. During the preview, Premium colors, fonts and effects are samples in Settings only. On the first launch after expiry, GRID returns to the free layout and remembers your choices.</p></details>
+   <details><summary>How do I restore Premium?</summary><p>Sign in to Microsoft Store with the account used for your purchase. Save any pending changes, then select // CONFIG → GRID Premium → Restore purchase. If confirmation is pending, try again later. You don’t need to pay again.</p></details>
    <details><summary>Can I use GRID as a live wallpaper alternative?</summary><p>For a spare screen, yes. Run GRID fullscreen for a sci-fi display with real PC readings, or keep it in a window. Your desktop background stays in place. GRID runs as a Windows app without a screensaver or in-game overlay.</p></details>
-   <details><summary>How do I switch to Systems Focus?</summary><p>Open // CONFIG → Display → Focus profile, select Systems and choose Apply &amp; close. Windows readings must be enabled in Privacy. With Standard motion, panels refresh in a short sequence from the same sample. Choose Overview to return to the default dashboard and stop detailed sampling. <a href="pc-system-monitor.html">Read the PC monitoring guide ↗</a></p></details>
+   <details><summary>How do I switch to Systems Focus?</summary><p>Open // CONFIG → Profile &amp; layout, select Systems and choose Apply &amp; close. Windows readings must be enabled in General &amp; privacy. With Standard motion, panels refresh in a short sequence from the same sample. Switch both windows away from Systems to stop detailed sampling. <a href="pc-system-monitor.html">Read the PC monitoring guide ↗</a></p></details>
    <details><summary>Can anyone else see my processes?</summary><p>GRID keeps process names, IDs and gateway details in memory on your PC. They can be visible in screenshots and screen shares. Switch to Overview before sharing if you want to hide those details.</p></details>
-   <details><summary>Do I need an account or API keys?</summary><p>No. The Windows preview includes 26 public feeds. You decide which ones to enable. No GRID sign-in is required.</p></details>
+   <details><summary>Do I need an account or API keys?</summary><p>You can use Basic without a GRID account or API keys. Choose which public feeds to enable. Microsoft handles Premium purchases through your Store account.</p></details>
    <details><summary>Can I use it outside the US?</summary><p>Choose Airspace only and enter coordinates with a label. Aircraft coverage depends on available reports. Weather and national indicators are US-focused.</p></details>
-   <details><summary>What do I do if a panel is blank?</summary><p>Check online and regional permissions under // CONFIG → Privacy. Then check Feeds for the last update and retry time. A missing value may reflect local coverage, provider limits or an unsupported Windows counter.</p></details>
-   <details><summary>How do I add my own headlines?</summary><p>Enable personal feeds in Privacy and apply. Under News, add a public website or RSS or Atom feed you have permission to use. Some sites don’t publish a feed. Avoid private links and URLs containing keys.</p></details>
-   <details><summary>Can I mix colors and fonts?</summary><p>Yes. The gallery shows ten examples. In Display, choose the palette and typography independently for 50 built-in combinations. You can also save your own color palettes.</p></details>
+   <details><summary>What do I do if a panel is blank?</summary><p>Check online and regional permissions under // CONFIG → General &amp; privacy. Then check Feed status for the last update and retry time. A missing value may reflect local coverage, provider limits or an unsupported Windows counter.</p></details>
+   <details><summary>How do I add my own headlines?</summary><p>Enable personal feeds in General &amp; privacy and apply. Under News &amp; watchlist, add a public website or RSS or Atom feed you have permission to use. Some sites don’t publish a feed. Avoid private links and URLs containing keys.</p></details>
+   <details><summary>Can I keep the dashboard passive?</summary><p>Yes. In General &amp; privacy you can turn off Clickable headlines and Instrument tips separately. With links on, only choosing a story opens your browser.</p></details>
+   <details><summary>Can I mix colors and fonts?</summary><p>Yes. The gallery shows ten examples. In Appearance, Premium lets you choose the palette and typography independently for 50 built-in combinations. You can also save your own color palettes.</p></details>
    <details><summary>What does the GNHI score mean?</summary><p>GRID’s unofficial US index compares 11 national indicators with their own histories. A score of 50 is typical. Higher scores are more favorable. GRID weights each indicator equally and shows N/A until all 11 can be scored. The index is for entertainment only.</p></details>
    <details><summary>Can GRID prevent OLED burn-in?</summary><p>No software can guarantee that. Standard is on by default. OLED and Custom offer additional ways to reduce static exposure. All four modes, including Off, are free. Keep your monitor’s own protection features enabled.</p></details>
-   <details><summary>How can I reduce CPU usage?</summary><p>Set Motion to Low or Off in Display and disable overlays in Effects. Resource use depends on your screen resolution, graphics hardware and enabled sources.</p></details>
-   <details><summary>How do I pause updates?</summary><p>Turn off online feeds in Privacy and apply. Hiding GRID in the system tray leaves enabled services running. Exit GRID to stop them all.</p></details>
+   <details><summary>How can I reduce CPU usage?</summary><p>In Motion &amp; effects, set motion to Low or Off and disable overlays. Resource use depends on your screen resolution, graphics hardware and enabled sources.</p></details>
+   <details><summary>How do I pause updates?</summary><p>Turn off online feeds in General &amp; privacy and apply. Hiding GRID in the system tray leaves enabled services running. Exit GRID to stop them all.</p></details>
   </div>
  </section>
 </main>
@@ -160,7 +180,7 @@
  <video controls playsinline preload="none" aria-label="GRID for Windows, 18-second demonstration" aria-describedby="synopsis">
   <track kind="captions" srclang="en" label="English" data-src="grid-tour.vtt">
  </video>
- <details><summary>Tour transcript</summary><p id="synopsis">Soft electronic music plays. A teal globe introduces GRID. In Nightwave, Overview shows weather, aircraft and a world map. Systems Focus compares example processes with memory and network charts. Ember, Verdant Signal and Prism show three of ten palettes, each paired with one of five type styles. The globe returns as the music fades. All readings are examples.</p></details>
+ <details><summary>Tour transcript</summary><p id="synopsis">Soft electronic music plays. A teal globe introduces GRID. In Nightwave, Overview shows weather, aircraft and a world map. Systems Focus compares example processes with memory and network charts. Overview is free. The Nightwave theme and the following layouts are Premium. Compact shows selected widgets in Ember. Ticker appears in Standard, Slim and Dual, followed by Overview and Systems on separate screens. The globe returns as the music fades. All readings are examples.</p></details>
 </dialog>
 <footer><div class="wrap"><div class="bar">
  <a class="brand" href="index.html"><img src="mark.svg" alt="" width="38" height="23">GRID</a>

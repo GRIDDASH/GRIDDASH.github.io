@@ -9,23 +9,30 @@ if(tour?.showModal){
  // A directly opened HTML file cannot fetch a sibling caption track in Edge.
  const offlineCaptions=`WEBVTT
 
-00:00:00.000 --> 00:00:03.000
+00:00:00.000 --> 00:00:02.100
 [Soft electronic music]
-GRID, a sci-fi dashboard for Windows
+GRID for Windows 11
 
-00:00:03.100 --> 00:00:07.470
-Overview shows example weather,
-nearby flights and world events.
+00:00:02.150 --> 00:00:05.190
+Basic Overview shows sample weather,
+aircraft and global events.
 
-00:00:07.560 --> 00:00:11.950
-Systems Focus compares apps,
-memory use and network traffic.
+00:00:05.250 --> 00:00:08.190
+Premium Systems Focus shows
+which apps are busy.
 
-00:00:12.060 --> 00:00:14.950
-Ten palettes and five type styles.
+00:00:08.250 --> 00:00:10.790
+Pick your widgets in Premium Compact.
 
-00:00:15.050 --> 00:00:17.970
-Your second screen. Your command center.
+00:00:10.850 --> 00:00:13.490
+Premium Ticker has Standard,
+Slim and Dual layouts.
+
+00:00:13.550 --> 00:00:15.890
+Premium can run two dashboards.
+
+00:00:15.950 --> 00:00:18.000
+GRID. Your desktop observatory.
 [Music fades]`
  watch.setAttribute('aria-haspopup','dialog')
  watch.addEventListener('click',event=>{
@@ -45,15 +52,29 @@ const themes=document.querySelectorAll('[data-theme]')
 if(display){
  const profiles=document.querySelectorAll('[data-profile]')
  let selected=document.querySelector('[data-theme][aria-pressed=true]')
- let systems=location.hash==='#systems'
+ const subjects={
+  Overview:'Overview with sample weather, aircraft, world events and hardware gauges',
+  Systems:'Systems Focus with example process groups, hardware histories and network traffic',
+  Compact:'Compact widgets with memory, CPU, weather, network and storage examples',
+  Ticker:'Ticker in Standard, Slim and Dual from top to bottom with sample headlines'
+ }
+ const anchors={Overview:'#preview',Systems:'#systems',Compact:'#compact',Ticker:'#ticker'}
+ const fromHash=()=>Object.keys(anchors).find(key=>anchors[key]===location.hash)
+ let profile=fromHash()||'Overview'
  function preview(){
   const {theme,type}=selected.dataset
-  for(const item of profiles)item.setAttribute('aria-pressed',String((item.dataset.profile==='Systems')===systems))
+  for(const item of profiles){
+   const key=item.dataset.profile
+   item.setAttribute('aria-pressed',String(key===profile))
+   document.getElementById(key.toLowerCase()+'Info').hidden=key!==profile
+  }
   for(const item of themes)item.setAttribute('aria-pressed',String(item===selected))
-  document.getElementById('overviewInfo').hidden=systems
-  document.getElementById('systemsInfo').hidden=!systems
-  const file=(systems?'Systems-':'')+theme.replaceAll(' ','')+'.png'
-  const subject=systems?'Systems Focus with example process groups, hardware histories and network traffic':'Overview with sample weather, aircraft, world events and hardware gauges'
+  const file=(profile==='Overview'?'':profile+'-')+theme.replaceAll(' ','')+'.png'
+  const subject=subjects[profile]
+  const basicStyle=['Phosphor','Ember'].includes(theme)&&type==='Original'
+  document.getElementById('edition').textContent=profile==='Overview'
+   ?basicStyle?'Free Overview':'Free Overview · Premium styling'
+   :'Premium · '+(profile==='Systems'?'Systems Focus':profile)
   display.alt='GRID '+subject+' in '+theme+' with '+type+' typography'
   display.src=file
   display.closest('a').href=file
@@ -65,15 +86,17 @@ if(display){
   preview()
  })
  for(const button of profiles)button.addEventListener('click',()=>{
-  systems=button.dataset.profile==='Systems'
-  history.replaceState(null,'',systems?'#systems':'#preview')
+  profile=button.dataset.profile
+  history.replaceState(null,'',anchors[profile])
   preview()
  })
  window.addEventListener('hashchange',()=>{
-  if(location.hash!=='#systems'&&location.hash!=='#preview')return
-  systems=location.hash==='#systems'
+  if(location.hash==='#trial')document.getElementById('trial').open=true
+  if(!fromHash())return
+  profile=fromHash()
   preview()
  })
+ if(location.hash==='#trial')document.getElementById('trial').open=true
  preview()
 }
 if(viewer?.showModal){
